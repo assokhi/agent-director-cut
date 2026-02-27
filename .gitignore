@@ -1,7 +1,3 @@
-# ============================================================
-# Creative Director — Git Ignore
-# ============================================================
-
 # --- Environment & Secrets (CRITICAL — never commit!) ---
 .env
 .env.local
